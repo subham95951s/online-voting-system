@@ -1,0 +1,24 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; }
+header { text-align:center; background:#003366; color:white; padding:20px; }
+nav { background:#0055a5; text-align:center; padding:10px; }
+nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+nav a:hover { text-decoration:underline; }
+
+.grid { display:flex; justify-content:center; gap:20px; padding:40px; flex-wrap:wrap; }
+.card { flex:1 1 250px; background:#fff; padding:20px; border-radius:12px; box-shadow:0 5px 15px rgba(0,0,0,0.1); text-align:center; }
+.card .btn { display:inline-block; margin-top:15px; padding:10px 20px; background:#4CAF50; color:white; border-radius:6px; text-decoration:none; }
+.card .btn:hover { background:#388e3c; }
+
+.progress-bar { display:flex; align-items:center; justify-content:space-between; margin:10px auto; max-width:600px; }
+.bar { flex:1; height:20px; margin:0 10px; background:#ddd; border-radius:10px; overflow:hidden; }
+.fill { height:100%; background:#4CAF50; transition:width 0.5s ease-in-out; }
+
+.candidate-card { flex:1 1 200px; border:1px solid #ccc; border-radius:10px; padding:15px; margin:10px; cursor:pointer; transition:0.3s; text-align:center; }
+.candidate-card:hover { box-shadow:0 5px 15px rgba(0,0,0,0.2); }
+.selected { border:2px solid #4CAF50; }
+
+footer { background:#333; color:white; text-align:center; padding:15px; margin-top:30px; }
+
+input[type=radio] { transform: scale(1.5); margin-bottom:10px; }
+button { padding:10px 20px; background:#4CAF50; color:white; border:none; border-radius:6px; cursor:pointer; }
+button:hover { background:#388e3c; }
