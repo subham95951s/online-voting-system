@@ -19,5 +19,10 @@
     <p>Manage candidates, view and reset votes.</p>
     <a class="btn" href="admin.php">Admin Panel</a>
   </div>
+  <div class="card">
+    <h3>🇮🇳 Experience India</h3>
+    <p>Explore ecology, culture, and social innovations.</p>
+    <a class="btn" href="experience_india.php">Open Experience</a>
+  </div>
 </section>
 <footer>&copy; 2025 Online Voting System</footer>
